@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,product,quantity,unit_price,order_status
+O1001,C001,2023-01-10,Laptop,1,1200.00,CLOSED
+O1002,C002,2023-01-12,Phone,2,800.00,CLOSED
+O1003,C003,2023-01-15,Headphones,3,150.00,Completed
+O1004,C001,2023-01-18,Monitor,2,300.00,Cancelled
+O1005,C004,2023-01-20,Tablet,1,600.00,Completed
+O1006,C005,2023-01-25,Laptop,1,1250.00,Completed
+O1007,C006,2023-02-01,Keyboard,4,100.00,Completed
+O1008,C002,2023-02-05,Monitor,1,350.00,Completed
+O1009,C003,2023-02-10,Phone,1,850.00,Returned
+O1010,C001,2023-02-15,Mouse,5,50.00,Completed

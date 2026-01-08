@@ -1,0 +1,9 @@
+customer_id,customer_name,email,city,country,signup_date
+C001,John Smith,john.smith@email.com,New York,USA,2022-01-15
+C002,Jane Doe,jane.doe@email.com,London,UK,2022-02-10
+C003,Rahul Verma,rahul.verma@email.com,Bangalore,India,2022-03-05
+C004,Maria Garcia,maria.garcia@email.com,Madrid,Spain,2022-03-20
+C005,Wei Chen,wei.chen@email.com,Shanghai,China,2022-04-01
+C006,Ahmed Ali,ahmed.ali@email.com,Dubai,UAE,2022-04-18
+C007,Sarah Johnson,sarah.j@email.com,Toronto,Canada,2022-05-02
+C008,David Brown,david.b@email.com,Sydney,Australia,2022-05-15
